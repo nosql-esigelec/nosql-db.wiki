@@ -4,6 +4,7 @@
 - [AuraDB](https://github.com/nosql-esigelec/inge3a_24/blob/main/setup/neo4j-aura.pdf)
 - [Github Classroom](https://github.com/nosql-esigelec/inge3a_24/blob/main/setup/github-classroom.pdf)
 ### [Projet & Travaux pratiques](https://github.com/nosql-esigelec/inge3a_24/tree/main/project)
+- [Consignes du projet](https://github.com/nosql-esigelec/projops)
 - [Getting Started with Mongo](https://github.com/nosql-esigelec/inge3a_24/tree/main/workshops/getting_started_mongo)
 - [ProjOps - Sprint 1](#link)
 - [Getting Started with Neo4j](https://github.com/nosql-esigelec/inge3a_24/tree/main/workshops/getting_started_neo4j)
