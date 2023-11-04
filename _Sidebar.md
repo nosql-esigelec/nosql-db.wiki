@@ -1,0 +1,16 @@
+### [Accueil](https://github.com/nosql-esigelec/hello-world/wik) 
+### [Prérequis et configurations](https://github.com/nosql-esigelec/inge3a_24/tree/main/setup) 
+- [MongoDB Atlas](https://github.com/nosql-esigelec/inge3a_24/blob/main/setup/mongo-atlas.pdf)
+- [AuraDB](https://github.com/nosql-esigelec/inge3a_24/blob/main/setup/neo4j-aura.pdf)
+- [Github Classroom](https://github.com/nosql-esigelec/inge3a_24/blob/main/setup/github-classroom.pdf)
+### [Projet & Travaux pratiques](https://github.com/nosql-esigelec/inge3a_24/tree/main/project)
+- [Getting Started with Mongo](https://github.com/nosql-esigelec/inge3a_24/tree/main/workshops/getting_started_mongo)
+- [ProjOps - Sprint 1: ](#link)
+- [Getting Started with Neo4j](https://github.com/nosql-esigelec/inge3a_24/tree/main/workshops/getting_started_neo4j)
+- [ProjOps - Sprint 2: ](#link)
+- [Cloud Basics](link)
+- [ProjOps - Sprint 3: ](#link)
+### [Cours Magistraux](https://github.com/nosql-esigelec/hello-world/wiki/Cours-Magistraux)
+- MongoDB
+- Neo4j
+### [Ressources](https://github.com/nosql-esigelec/hello-world/wiki/Ressources)
