@@ -1,4 +1,4 @@
-### [Accueil](https://github.com/nosql-esigelec/hello-world/wik) 
+### [Accueil](https://github.com/nosql-esigelec/inge3a_24/wiki) 
 ### [Prérequis et configurations](https://github.com/nosql-esigelec/inge3a_24/tree/main/setup) 
 - [MongoDB Atlas](https://github.com/nosql-esigelec/inge3a_24/blob/main/setup/mongo-atlas.pdf)
 - [AuraDB](https://github.com/nosql-esigelec/inge3a_24/blob/main/setup/neo4j-aura.pdf)
