@@ -14,4 +14,4 @@
 ### [Cours Magistraux](https://github.com/nosql-esigelec/hello-world/wiki/Cours-Magistraux)
 - MongoDB
 - Neo4j
-### [Ressources](https://github.com/nosql-esigelec/hello-world/wiki/Ressources)
+### [Ressources](https://github.com/nosql-esigelec/inge3a_24/wiki/Ressources)
