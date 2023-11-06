@@ -20,3 +20,11 @@
    - Conclusion :
      - Résumé des résultats
      - Perspectives pour le prochain sprint
+
+---
+### Add user to docker group
+```
+sudo groupadd docker
+sudo usermod -aG docker $USER
+newgrp docker
+```
