@@ -47,7 +47,7 @@ Replace `sprints` with the path of the file or directory you want to update.
 
 **To pull the sprint 2 resources apply this command**
 ```bash
-git checkout FETCH_HEAD -- pytest.ini sprints api/v1/src/db/neo4j_db.py api/v1/src/models api/v1/src/routers/sections.py api/v1/src/services/sections_service api/v1/src/utils api/v1/tests/crud/crud_neo4j.py api/v1/tests/services/test_section_service.py api/v1/tests/routes/test_section_routes.py
+git checkout FETCH_HEAD -- pytest.ini sprints api/v1/src/db/neo4j_db.py api/v1/src/models api/v1/src/routers/sections.py api/v1/src/services/sections_service.py api/v1/src/utils api/v1/tests/crud/test_crud_neo4j.py api/v1/tests/services/test_section_service.py api/v1/tests/routes/test_section_routes.py
 ```
 
 
