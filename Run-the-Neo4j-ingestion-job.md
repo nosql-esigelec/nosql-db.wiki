@@ -1,5 +1,12 @@
 # Ingest Data in Neo4j
 
+### Navigate to you project repo
+Make sure you already applied this command to set a gocod as a remote repo:
+```bash
+git remote add gocod https://<token>@github.com/nosql-esigelec/gocod.git
+```
+> Be sure you're using the right **token** value
+
 ### Get the data and job from Gocod
 
 ```bash
