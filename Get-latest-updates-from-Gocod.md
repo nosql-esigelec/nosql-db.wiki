@@ -53,6 +53,10 @@ git checkout FETCH_HEAD -- pytest.ini sprints api/v1/src/db/neo4j_db.py api/v1/s
 ```bash
 git checkout FETCH_HEAD -- pytest.ini sprints api/v1/src/db/ingestion/
 ```
+**To pull the sprint 2 Project and Template Service's Test**
+```bash
+git checkout FETCH_HEAD -- api/v1/tests/services/test_project_service.py api/v1/tests/services/test_template_service.py
+```
 
 
 
