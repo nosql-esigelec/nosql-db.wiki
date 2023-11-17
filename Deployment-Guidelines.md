@@ -4,9 +4,9 @@ This documentation  is about deployment. I provided you resources to getting sta
 
 To keep in mind:
 - Deploy on GCP*
-- Deploy the two Databases*
-- Deploy the API(Bonus)
-- Deploy the frontend(not mandatory and can be a Bonus)
+- Deploy the two Databases* `GCP Services: Compute Engine | GKE`
+- Deploy the API(Bonus) `GCP Services: Compute Engine | Cloud Run | App Engine`
+- Deploy the frontend(not mandatory and can be a Bonus) `GCP Services: Compute Engine | Cloud Run | App Engine`
 - Clear and relevant Deployment Doc in Markdown, in the repo*
 > This should at least contains the URIs to connect to your databases.
 
@@ -25,6 +25,7 @@ Make sure you already applied what is needed to pull lates updates
 git fetch gocod main
 git checkout FETCH_HEAD -- .devcontainer/ infra/
 ```
+> You'll have to reopen the Dev Container, as the installations of Terraform and Ansible has been added.
 Check if you have the right data using the command:
 ```bash
 tree infra/
