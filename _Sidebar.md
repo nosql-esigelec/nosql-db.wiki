@@ -3,6 +3,11 @@
 - [MongoDB Atlas](https://github.com/nosql-esigelec/inge3a_24/blob/main/setup/mongo-atlas.pdf)
 - [AuraDB](https://github.com/nosql-esigelec/inge3a_24/blob/main/setup/neo4j-aura.pdf)
 - [Github Classroom](https://github.com/nosql-esigelec/inge3a_24/blob/main/setup/github-classroom.pdf)
+### Toujours utils
+- [Get Latest Updates from GoCod](https://github.com/nosql-esigelec/inge3a_24/wiki/Get-latest-updates-from-Gocod)
+- [GoCod Data Model](https://github.com/nosql-esigelec/inge3a_24/wiki/Neo4j-Data-Model(Gocod))
+- [Updates for Sprint 2](https://github.com/nosql-esigelec/inge3a_24/wiki/Run-the-Neo4j-ingestion-job)
+- [Updates for Deployment](https://github.com/nosql-esigelec/inge3a_24/wiki/Deployment-Guidelines)
 ### [Projet & Travaux pratiques](https://github.com/nosql-esigelec/inge3a_24/tree/main/project)
 - [Consignes du projet](https://github.com/nosql-esigelec/projops/wiki)
 - [Getting Started with Mongo](https://github.com/nosql-esigelec/inge3a_24/tree/main/workshops/getting_started_mongo)
@@ -12,6 +17,7 @@
 - [Cloud Basics](link)
 - [GoCod - Sprint 3](#link)
 ### [Cours Magistraux](https://github.com/nosql-esigelec/hello-world/wiki/Cours-Magistraux)
-- MongoDB
-- Neo4j
+- [MongoDB](https://github.com/nosql-esigelec/inge3a_24/blob/main/courses/intro-to-nosql-mongo.pdf)
+- [Neo4j](https://github.com/nosql-esigelec/inge3a_24/blob/main/courses/intro-to-nosql-neo4j.pdf)
+- [Best Practices](https://github.com/nosql-esigelec/inge3a_24/blob/main/courses/bests-practices.pdf)
 ### [Ressources](https://github.com/nosql-esigelec/inge3a_24/wiki/Ressources)
