@@ -23,7 +23,7 @@ Make sure you already applied what is needed to pull lates updates
 
 ```bash
 git fetch gocod main
-git checkout FETCH_HEAD -- infra/
+git checkout FETCH_HEAD -- .devcontainer/ infra/
 ```
 Check if you have the right data using the command:
 ```bash
