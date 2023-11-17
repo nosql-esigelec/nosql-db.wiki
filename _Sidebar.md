@@ -1,5 +1,5 @@
-### [Accueil](https://github.com/nosql-esigelec/inge3a_24/wiki) 
-### Toujours utils
+### [Home](https://github.com/nosql-esigelec/inge3a_24/wiki) 
+### GoCod Resources
 - [GoCod: Get Latest Updates](https://github.com/nosql-esigelec/inge3a_24/wiki/Get-latest-updates-from-Gocod)
 - [GoCod: Data Model](https://github.com/nosql-esigelec/inge3a_24/wiki/Neo4j-Data-Model(Gocod))
 - [GoCod: Updates for Sprint 2](https://github.com/nosql-esigelec/inge3a_24/wiki/Run-the-Neo4j-ingestion-job)
