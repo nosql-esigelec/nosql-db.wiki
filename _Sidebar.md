@@ -6,11 +6,11 @@
 ### [Projet & Travaux pratiques](https://github.com/nosql-esigelec/inge3a_24/tree/main/project)
 - [Consignes du projet](https://github.com/nosql-esigelec/projops/wiki)
 - [Getting Started with Mongo](https://github.com/nosql-esigelec/inge3a_24/tree/main/workshops/getting_started_mongo)
-- [ProjOps - Sprint 1](#link)
+- [GoCod - Sprint 1](#link)
 - [Getting Started with Neo4j](https://github.com/nosql-esigelec/inge3a_24/tree/main/workshops/getting_started_neo4j)
-- [ProjOps - Sprint 2](#link)
+- [GoCod - Sprint 2](#link)
 - [Cloud Basics](link)
-- [ProjOps - Sprint 3](#link)
+- [GoCod - Sprint 3](#link)
 ### [Cours Magistraux](https://github.com/nosql-esigelec/hello-world/wiki/Cours-Magistraux)
 - MongoDB
 - Neo4j
