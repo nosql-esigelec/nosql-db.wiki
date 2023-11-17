@@ -37,5 +37,5 @@ The results should look like this:
 ├── init-deploy.sh
 └── terraform/
 ```
-#### Follow the README.md focumentation for deployment with Terraform and Ansible.
+#### Follow the README.md documentation for deployment with Terraform and Ansible.
 :warning: I remind you that if you already have a way or think you have a better one, you can use it.
