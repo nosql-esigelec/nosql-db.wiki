@@ -1,9 +1,9 @@
 ### [Accueil](https://github.com/nosql-esigelec/inge3a_24/wiki) 
 ### Toujours utils
-- [Get Latest Updates from GoCod](https://github.com/nosql-esigelec/inge3a_24/wiki/Get-latest-updates-from-Gocod)
-- [GoCod Data Model](https://github.com/nosql-esigelec/inge3a_24/wiki/Neo4j-Data-Model(Gocod))
-- [Updates for Sprint 2](https://github.com/nosql-esigelec/inge3a_24/wiki/Run-the-Neo4j-ingestion-job)
-- [Updates for Deployment](https://github.com/nosql-esigelec/inge3a_24/wiki/Deployment-Guidelines) :warning: Latest 
+- [GoCod: Get Latest Updates](https://github.com/nosql-esigelec/inge3a_24/wiki/Get-latest-updates-from-Gocod)
+- [GoCod: Data Model](https://github.com/nosql-esigelec/inge3a_24/wiki/Neo4j-Data-Model(Gocod))
+- [GoCod: Updates for Sprint 2](https://github.com/nosql-esigelec/inge3a_24/wiki/Run-the-Neo4j-ingestion-job)
+- [GoCod: Updates for Deployment](https://github.com/nosql-esigelec/inge3a_24/wiki/Deployment-Guidelines) :warning: Latest 
 ### [Projet & Travaux pratiques](https://github.com/nosql-esigelec/inge3a_24/tree/main/project)
 - [Consignes du projet](https://github.com/nosql-esigelec/projops/wiki)
 - [Getting Started with Mongo](https://github.com/nosql-esigelec/inge3a_24/tree/main/workshops/getting_started_mongo)
