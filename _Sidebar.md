@@ -2,7 +2,8 @@
 ### GoCod Resources
 - [GoCod: Get Latest Updates](https://github.com/nosql-esigelec/inge3a_24/wiki/Get-latest-updates-from-Gocod)
 - [GoCod: Data Model](https://github.com/nosql-esigelec/inge3a_24/wiki/Neo4j-Data-Model(Gocod))
-- [GoCod: Updates for Sprint 2](https://github.com/nosql-esigelec/inge3a_24/wiki/Run-the-Neo4j-ingestion-job)
+- [GoCod: Ingestion for Sprint 2](https://github.com/nosql-esigelec/inge3a_24/wiki/Run-the-Neo4j-ingestion-job)
+- [GoCod: Advanced Testing](https://github.com/nosql-esigelec/inge3a_24/wiki/Gocod:-Advanced-Testing-Guide)
 - [GoCod: Updates for Deployment](https://github.com/nosql-esigelec/inge3a_24/wiki/Deployment-Guidelines) :warning: Latest 
 ### [Projet & Travaux pratiques](https://github.com/nosql-esigelec/inge3a_24/tree/main/project)
 - [Consignes du projet](https://github.com/nosql-esigelec/projops/wiki)
