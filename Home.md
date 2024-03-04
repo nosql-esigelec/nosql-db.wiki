@@ -20,7 +20,7 @@ Ce wiki est votre point de départ pour le cours NoSQL. Vous y trouverez toutes 
    - :black_square_button: BDD: `MongoDB`, `Neo4j`
    - :black_square_button: Virtualization: `Docker`
    - :black_square_button: Code: `Python`, `Github Actions`
-   - :black_square_button: Cloud: `GCP`
+   - :black_square_button: Cloud: `GCP(Compute engine, Network, Cloud Run)`
    - :red_square: IaC: `Terraform`, `Pulumi`
 
 ## Liens rapides
