@@ -4,9 +4,9 @@ Ce wiki est votre point de départ pour le cours NoSQL. Vous y trouverez toutes 
 
 ## Généralités
 - **Objet du cours**: Introduction aux bases de données NoSQL
-- **Nombre de séances**: 3 Lundis
-- **Contrôle**: 07/12/2023
-- **:warning: Prérequis**: Suivre les instructions de la section [Prérequis et configurations](https://github.com/nosql-esigelec/inge3a_24/tree/main/setup) avant la première séance.
+- **Nombre de séances**: 3 Mercredi
+- **Contrôle**: 17/12/2024
+- **:warning: Prérequis**: Suivre les instructions de la section [Prérequis et configurations](https://github.com/nosql-esigelec/nosql-db/tree/main/setup) avant la première séance.
 
 ## Objectifs
 - **Compétences visées**: 
